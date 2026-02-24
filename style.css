@@ -85,3 +85,16 @@ h2 { color: var(--primary); border-bottom: 2px solid var(--accent); display: inl
     font-weight: 600;
     font-size: 1.05rem;
 }
+
+
+
+.mvo-section { background: var(--primary); color: white; padding: 60px 0; }
+.mvo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+.mvo-card { padding: 20px; border: 1px solid rgba(255,255,255,0.2); border-radius: 8px; }
+.mvo-card.highlight { background: white; color: var(--dark); }
+
+.strat-guideline { font-style: italic; font-size: 1.2rem; margin-bottom: 40px; color: var(--primary); }
+
+.pillars-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+.pillar { background: #fff; padding: 25px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); position: relative; border-top: 4px solid var(--accent); }
+.pillar .number { position: absolute; top: -15px; left: 20px; background: var(--accent); color: white; width: 30px; height: 30px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; }
