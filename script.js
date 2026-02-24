@@ -27,7 +27,12 @@ const translations = {
         vision_text: "We strive for Ugandan students, regardless of background, to have the opportunity to fully develop their talents to contribute to a just society. We believe in a generation that, through education and support, will develop into self-aware individuals who strengthen their community, break the cycle of poverty, and build a sustainable future.",
                 //Objective
         obj_title: "Objective",
+        objective_text_1: "•	According to the statutes, the foundation's goal is: By directly collaborating with local organizations (Anglican church denomination) and their representatives, namely Paul and Damali ZZiwa, we aim to financially and coachingly support young people in Uganda in pursuing the most suitable vocational training. We do not discriminate based on background, skin color, religion, or gender; " ,
+        objective_text_2: "•	We aim to provide students in Uganda not only access to quality education but also support in their overall development through funding studies, promoting their mental and physical health, and providing guidance towards employment, in close collaboration with local partners. With this, we want to contribute to a generation that can build a sustainable future with confidence, self-reliance, and well-being." ,
+        
         non_profit: "The foundation is non-profit.",
+
+        // strategy
         strat_title: "Strategy and Activities",
         strat_guideline: "Our strategy is focused on creating sustainable impact by not only providing financial support, but also guiding them in health and career development.",
         p1_title: "Education & Study Support",
@@ -69,7 +74,12 @@ const translations = {
         vision_text: "Wij streven ernaar dat Oegandese studenten, ongeacht hun achtergrond, de mogelijkheid krijgen om hun talenten volledig te ontplooien en zo bij te dragen aan een rechtvaardige samenleving. Wij geloven in een generatie die zich door middel van onderwijs en ondersteuning ontwikkelt tot zelfbewuste individuen die hun gemeenschap versterken, de vicieuze cirkel van armoede doorbreken en bouwen aan een duurzame toekomst.",
             //Objective
         obj_title: "Doelstelling",
+        objective_text_1:"Conform de statuten luidt de doelstelling van de stichting als volgt: door middel van directe samenwerking met lokale organisaties (de Anglicaanse kerkgemeenschap) en hun vertegenwoordigers, te weten Paul en Damali Zziwa, beogen wij jongeren in Oeganda zowel financieel als door middel van coaching te ondersteunen bij het volgen van een passende beroepsopleiding. Hierbij maken wij geen onderscheid op basis van achtergrond, huidskleur, religie of geslacht.",
+        objective_text_2:"Wij streven ernaar om studenten in Oeganda niet alleen toegang te bieden tot kwalitatief hoogwaardig onderwijs, maar hen ook te ondersteunen in hun algehele ontwikkeling. Dit realiseren wij door het financieren van studies, het bevorderen van hun mentale en fysieke gezondheid en het bieden van begeleiding naar de arbeidsmarkt, in nauwe samenwerking met lokale partners. Hiermee willen wij bijdragen aan een generatie die met zelfvertrouwen, zelfredzaamheid en welzijn kan bouwen aan een duurzame toekomst.",
+
         non_profit: "De stichting heeft geen winstoogmerk.",
+
+            // Strategy
         strat_title: "Strategie en Activiteiten",
         strat_guideline: "Onze strategie is gericht op het creëren van duurzame impact door niet alleen financiële steun te bieden, maar hen ook te begeleiden in gezondheid en carrièreontwikkeling.",
         p1_title: "Onderwijs & Studiebegeleiding",
