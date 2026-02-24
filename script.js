@@ -24,7 +24,8 @@ const translations = {
         mission_text: "Our mission is to give youth and students in Uganda the opportunity to fully develop themselves by supporting them in their studies, health, and future prospects. We do this together with local partners, allowing them to make a sustainable and meaningful contribution to their community from their own strength..",
                 //vision
         vision_title: "Vision",
-        vision_text: "We strive for Ugandan students, regardless of background, to have the opportunity to fully develop their talents to contribute to a just society.",
+        vision_text: "We strive for Ugandan students, regardless of background, to have the opportunity to fully develop their talents to contribute to a just society. We believe in a generation that, through education and support, will develop into self-aware individuals who strengthen their community, break the cycle of poverty, and build a sustainable future.",
+                //Objective
         obj_title: "Objective",
         non_profit: "The foundation is non-profit.",
         strat_title: "Strategy and Activities",
@@ -65,8 +66,8 @@ const translations = {
         mission_text: "Onze missie is om jongeren en studenten in Oeganda de kans te bieden zichzelf volledig te ontplooien door hen te ondersteunen op het gebied van studie, gezondheid en toekomstperspectief. Dit doen wij in nauwe samenwerking met lokale partners, waardoor zij vanuit hun eigen kracht een duurzame en betekenisvolle bijdrage kunnen leveren aan hun gemeenschap..",
             //Vision
         vision_title: "Visie",
+        vision_text: "Wij streven ernaar dat Oegandese studenten, ongeacht hun achtergrond, de mogelijkheid krijgen om hun talenten volledig te ontplooien en zo bij te dragen aan een rechtvaardige samenleving. Wij geloven in een generatie die zich door middel van onderwijs en ondersteuning ontwikkelt tot zelfbewuste individuen die hun gemeenschap versterken, de vicieuze cirkel van armoede doorbreken en bouwen aan een duurzame toekomst.",
             //Objective
-        vision_text: "Wij streven ernaar dat Oegandese studenten, ongeacht hun achtergrond, de kans krijgen hun talenten volledig te ontwikkelen en bij te dragen aan een rechtvaardige samenleving.",
         obj_title: "Doelstelling",
         non_profit: "De stichting heeft geen winstoogmerk.",
         strat_title: "Strategie en Activiteiten",
