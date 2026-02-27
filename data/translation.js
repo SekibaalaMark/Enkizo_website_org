@@ -50,9 +50,14 @@ const translations = {
 
 
 
+        mission_and_vision_title: "Mission & Vision",
 
-        mission_title: "Mission, Vision, and Objectives",
-        mission_content: "Our mission is to create lasting social impact through strategic partnerships."
+        mission_title: "Mission",
+        mission_text:
+        "Our mission is to give youth and students in Uganda the opportunity to fully develop themselves by supporting them in their studies, health, and future prospects. We do this together with local partners, enabling them to make a sustainable and meaningful contribution to their community from their own strength.",
+
+        vision_title: "Vision",
+        vision_text:"We strive for Ugandan students, regardless of background, to have the opportunity to fully develop their talents and contribute to a just society. We believe in a generation that, through education and support, grows into self-aware individuals who strengthen their community, break the cycle of poverty, and build a sustainable future.",
     },
 
     nl: {
@@ -105,9 +110,14 @@ const translations = {
         "In 2023 kwamen wij in contact met Paul en Damali Zziwa in Oeganda. Damali is predikant binnen de Anglicaanse Kerk en werkzaam als universitair docent in Ndejje, terwijl Paul werkzaam is bij Compassion Uganda. Al vele jaren zetten zij zich belangeloos in voor jongeren in het district Luwero. Zij bieden kosteloze begeleiding, geestelijke ondersteuning, zorg voor fysieke gezondheid en helpen bij het opstellen van studieplannen, overtuigd dat onderwijs de sleutel is tot doel en kansen. Hun ondersteuning stopt niet op achttienjarige leeftijd, maar gaat door totdat iedere jongere zelfredzaam is.",
         
 
-        
 
-        mission_title: "Missie, Visie en Doelstellingen",
-        mission_content: "Onze missie is het creëren van blijvende sociale impact via strategische samenwerkingen."
+        mission_and_vision_title: "Missie & Visie",
+
+        mission_title: "Missie",
+        mission_text:
+        "Onze missie is om jongeren en studenten in Oeganda de kans te geven zich volledig te ontwikkelen door hen te ondersteunen in hun studie, gezondheid en toekomstperspectief. Dit doen wij samen met lokale partners, zodat zij vanuit hun eigen kracht een duurzame en betekenisvolle bijdrage kunnen leveren aan hun gemeenschap.",
+
+        vision_title: "Visie",
+        vision_text:"Wij streven ernaar dat Oegandese studenten, ongeacht hun achtergrond, de mogelijkheid hebben hun talenten volledig te ontwikkelen en bij te dragen aan een rechtvaardige samenleving. Wij geloven in een generatie die door onderwijs en begeleiding uitgroeit tot zelfbewuste individuen die hun gemeenschap versterken, de armoedecirkel doorbreken en bouwen aan een duurzame toekomst.",
     }
 };

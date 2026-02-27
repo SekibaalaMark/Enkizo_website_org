@@ -227,3 +227,79 @@ section {
         margin-top: 20px;
     }
 }
+
+
+
+
+
+/* ===== MISSION & VISION SECTION ===== */
+
+.mission-vision-section {
+    padding: 100px 0;
+    background: linear-gradient(to bottom, #eef2f7, #ffffff);
+}
+
+.mission-vision-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+
+/* Cards */
+
+.mv-card {
+    background: white;
+    padding: 50px 40px;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.06);
+    text-align: center;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.mv-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.08);
+}
+
+/* Icon */
+
+.mv-icon {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+/* Titles */
+
+.mv-card h3 {
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+    color: #1e3a5f;
+}
+
+/* Text */
+
+.mv-card p {
+    font-size: 1.05rem;
+    line-height: 1.9;
+    color: #444;
+}
+
+/* Subtle Accent Borders */
+
+.mission-card {
+    border-top: 6px solid #1e3a5f;
+}
+
+.vision-card {
+    border-top: 6px solid #274c77;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .mv-card {
+        padding: 35px 25px;
+    }
+}
