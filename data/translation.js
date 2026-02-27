@@ -73,6 +73,63 @@ const translations = {
         "We aim to provide students in Uganda not only access to quality education but also support their overall development. This includes funding their studies, promoting mental and physical health, and guiding them toward employment in close collaboration with local partners. With this, we contribute to a generation that builds a sustainable future with confidence, self-reliance, and well-being.",
 
         non_profit_text: "The foundation operates as a non-profit organization.",
+
+
+
+
+
+
+        strategy_and_activities_title: "Strategy & Activities",
+
+        strategy_guideline_title: "Strategic Guideline",
+        strategy_guideline_text:
+        "Our strategy focuses on creating sustainable impact by not only providing financial support to young people in Uganda for their studies, but also guiding them in health, well-being, and career development. Through intensive collaboration with local partners, we strengthen students' self-reliance and increase the likelihood that they will contribute meaningfully to their community after completing their studies.",
+
+        pillar1_title: "Education & Study Support",
+        pillar1_text:
+        "Providing scholarships to talented but financially disadvantaged students. Close collaboration with local educational institutions to select suitable candidates. Offering guidance programs to ensure successful study completion.",
+
+        pillar2_title: "Health & Well-being",
+        pillar2_text:
+        "Ensuring access to basic healthcare. Promoting mental health through counseling, workshops, and peer support. Encouraging preventive programs focused on nutrition, hygiene, and sports.",
+
+        pillar3_title: "Career & Future Perspective",
+        pillar3_text:
+        "Providing career orientation and skills training. Building networks with local companies and organizations to create internship and employment opportunities. Coaching students in securing their first job or starting a business.",
+
+        pillar4_title: "Collaboration & Sustainability",
+        pillar4_text:
+        "Working with local partners to anchor impact within the community. Involving alumni as mentors and role models. Ensuring transparent accountability to donors and partners. Investing in sustainable solutions such as local knowledge transfer, not only financial support.",
+
+
+
+
+        approach_title: "Approach",
+
+        approach_1_title: "Collaboration with Local Partners",
+        approach_1_text:
+        "We work closely with a local couple who are well acquainted with the situation of students and the community. They are our eyes and ears on the ground, ensuring proper selection, guidance, and follow-up of students. Through this collaboration, our activities remain aligned with local needs and context.",
+
+        approach_2_title: "Annual Visits to Uganda",
+        approach_2_text:
+        "Board members visit the project annually in Uganda. During these visits, we speak with students, partners, and stakeholders to monitor progress and impact. These meetings strengthen relationships and ensure transparency and mutual trust.",
+
+        approach_3_title: "Transparent Working Method",
+        approach_3_text:
+        "All resources are carefully utilized and accounted for. We maintain close communication with partners and receive regular reports. Donors and stakeholders are informed about results and stories from Uganda, and donors are welcome to visit the project.",
+
+        approach_4_title: "Long-Term Involvement",
+        approach_4_text:
+        "We support students not only during their studies but also afterward in finding employment or starting a business. Alumni are encouraged to serve as mentors and role models for new students.",
+
+        approach_core_title: "Core of Our Approach",
+        approach_core_text:
+        "Our approach is personal, engaged, and sustainable. By collaborating with reliable local partners and being physically present in Uganda annually, we ensure that our support remains effective, transparent, and aligned with the real needs of the youth.",
+
+
+
+
+
     },
 
     nl: {
@@ -147,5 +204,57 @@ const translations = {
         "Wij streven ernaar studenten in Oeganda niet alleen toegang te bieden tot kwalitatief goed onderwijs, maar hen ook te ondersteunen in hun algehele ontwikkeling. Dit omvat het financieren van studies, het bevorderen van mentale en fysieke gezondheid en begeleiding richting werkgelegenheid in nauwe samenwerking met lokale partners. Hiermee dragen wij bij aan een generatie die met vertrouwen, zelfredzaamheid en welzijn bouwt aan een duurzame toekomst.",
 
         non_profit_text: "De stichting is een organisatie zonder winstoogmerk.",
+
+
+
+
+
+
+        strategy_and_activities_title: "Strategie & Activiteiten",
+
+        strategy_guideline_title: "Strategische Richtlijn",
+        strategy_guideline_text:
+        "Onze strategie is gericht op het creëren van duurzame impact door niet alleen financiële ondersteuning te bieden aan jongeren in Oeganda voor hun studie, maar hen ook te begeleiden op het gebied van gezondheid, welzijn en loopbaanontwikkeling. Door intensieve samenwerking met lokale partners versterken wij de zelfredzaamheid van studenten en vergroten wij de kans dat zij na hun studie een waardevolle bijdrage leveren aan hun gemeenschap.",
+
+        pillar1_title: "Onderwijs & Studieondersteuning",
+        pillar1_text:
+        "Het verstrekken van studiebeurzen aan getalenteerde maar financieel kwetsbare studenten. Nauwe samenwerking met lokale onderwijsinstellingen om geschikte kandidaten te selecteren. Het aanbieden van begeleidingsprogramma’s om succesvolle afronding van studies te bevorderen.",
+
+        pillar2_title: "Gezondheid & Welzijn",
+        pillar2_text:
+        "Zorgen voor toegang tot basisgezondheidszorg. Bevorderen van mentale gezondheid via counseling, workshops en peer support. Stimuleren van preventieve programma’s rondom voeding, hygiëne en sport.",
+
+        pillar3_title: "Loopbaan & Toekomstperspectief",
+        pillar3_text:
+        "Loopbaanoriëntatie en vaardigheidstraining. Netwerken met lokale bedrijven en organisaties om stage- en werkgelegenheidskansen te creëren. Coaching bij het vinden van een eerste baan of het starten van een onderneming.",
+
+        pillar4_title: "Samenwerking & Duurzaamheid",
+        pillar4_text:"Samenwerken met lokale partners om impact duurzaam te verankeren in de gemeenschap. Alumni betrekken als mentoren en rolmodellen. Transparante verantwoording aan donoren en partners. Investeren in duurzame oplossingen zoals lokale kennisoverdracht in plaats van uitsluitend financiële steun.",
+
+
+
+
+        approach_title: "Aanpak",
+
+        approach_1_title: "Samenwerking met Lokale Partners",
+        approach_1_text:
+        "Wij werken nauw samen met een lokaal echtpaar dat goed bekend is met de situatie van de studenten en de gemeenschap. Zij zijn onze ogen en oren ter plaatse en zorgen voor selectie, begeleiding en opvolging van studenten. Door deze samenwerking blijven onze activiteiten afgestemd op lokale behoeften en context.",
+
+        approach_2_title: "Jaarlijkse Bezoeken aan Oeganda",
+        approach_2_text:
+        "Bestuursleden bezoeken jaarlijks het project in Oeganda. Tijdens deze bezoeken spreken wij met studenten, partners en andere betrokkenen om voortgang en impact te monitoren. Deze ontmoetingen versterken de band en waarborgen transparantie en wederzijds vertrouwen.",
+
+        approach_3_title: "Transparante Werkwijze",
+        approach_3_text:
+        "Alle middelen worden zorgvuldig besteed en verantwoord. Wij onderhouden nauw contact met onze partners en ontvangen regelmatige rapportages. Donoren en betrokkenen worden geïnformeerd over resultaten en verhalen uit Oeganda. Donoren krijgen tevens de mogelijkheid het project te bezoeken.",
+
+        approach_4_title: "Langdurige Betrokkenheid",
+        approach_4_text:
+        "Wij ondersteunen studenten niet alleen tijdens hun studie, maar ook daarna bij het vinden van werk of het starten van een onderneming. Alumni worden aangemoedigd om nieuwe studenten te begeleiden als mentoren en rolmodellen.",
+
+        approach_core_title: "Kern van Onze Aanpak",
+        approach_core_text:
+        "Onze aanpak is persoonlijk, betrokken en duurzaam. Door samen te werken met betrouwbare lokale partners en jaarlijks zelf aanwezig te zijn in Oeganda, zorgen wij ervoor dat onze ondersteuning effectief, transparant en afgestemd blijft op de werkelijke behoeften van jongeren."
+
     }
 };
