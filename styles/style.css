@@ -303,3 +303,79 @@ section {
         padding: 35px 25px;
     }
 }
+
+
+
+
+/* ===== OBJECTIVES SECTION ===== */
+
+.objectives-section {
+    padding: 100px 0;
+    background: #f8fafc;
+}
+
+.objectives-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 40px;
+    margin-bottom: 50px;
+}
+
+/* Objective Cards */
+
+.objective-card {
+    background: white;
+    padding: 40px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    transition: 0.3s ease;
+}
+
+.objective-card:hover {
+    transform: translateY(-6px);
+}
+
+.objective-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    color: #1e3a5f;
+}
+
+.objective-card p {
+    font-size: 1.05rem;
+    line-height: 1.9;
+    color: #444;
+}
+
+/* Non-Profit Badge */
+
+.non-profit-box {
+    background: linear-gradient(135deg, #1e3a5f, #274c77);
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+/* Responsive Improvements */
+
+@media (max-width: 768px) {
+    .objectives-section {
+        padding: 70px 0;
+    }
+
+    .objective-card {
+        padding: 30px 20px;
+    }
+
+    .objective-card h3 {
+        font-size: 1.2rem;
+    }
+
+    .objective-card p {
+        font-size: 1rem;
+    }
+}
