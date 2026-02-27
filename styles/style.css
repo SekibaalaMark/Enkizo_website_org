@@ -25,3 +25,107 @@ section {
     background: white;
     border-radius: 6px;
 }
+
+
+
+/* ===== FOREWORD SECTION ===== */
+
+.foreword-section {
+    padding: 80px 0;
+    background: linear-gradient(to bottom, #f8fafc, #eef2f7);
+}
+
+.container {
+    width: 85%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.foreword-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.foreword-header h2 {
+    font-size: 2.2rem;
+    color: #1e3a5f;
+    margin-bottom: 10px;
+}
+
+.underline {
+    width: 70px;
+    height: 4px;
+    background: #1e3a5f;
+    margin: 0 auto;
+    border-radius: 2px;
+}
+
+/* Paragraph Styling */
+
+.foreword-content {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+    line-height: 1.8;
+    font-size: 1.05rem;
+    color: #333;
+    margin-bottom: 60px;
+}
+
+.foreword-content p {
+    margin-bottom: 20px;
+}
+
+/* ===== BOARD SECTION ===== */
+
+.board-section h3 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #1e3a5f;
+    font-size: 1.6rem;
+}
+
+.board-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.board-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+    transition: 0.3s ease;
+    text-align: center;
+}
+
+.board-card:hover {
+    transform: translateY(-5px);
+}
+
+.board-card span {
+    display: block;
+    font-size: 0.9rem;
+    color: #6b7280;
+    margin-bottom: 8px;
+}
+
+.board-card h4 {
+    font-size: 1.1rem;
+    color: #1e3a5f;
+    margin: 0;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .foreword-content {
+        padding: 25px;
+    }
+
+    .foreword-header h2 {
+        font-size: 1.8rem;
+    }
+}

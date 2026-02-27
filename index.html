@@ -2,8 +2,10 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>NGO Strategic Plan</title>
-    <link rel="stylesheet" href="css/styles.css">
+    <title>NGO Strategic</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <script src="js/main.js" defer></script>
+    <script src="data/translation.js" defer></script>
 </head>
 <body>
 
@@ -11,16 +13,61 @@
     <h1 data-key="site_title"></h1>
 
     <div class="language-switch">
-        <button onclick="setLanguage('en')">English</button>
-        <button onclick="setLanguage('nl')">Dutch</button>
+        <button onclick="setLanguage('en')">En</button>
+        <button onclick="setLanguage('nl')">Nl</button>
     </div>
 </header>
 
 <main>
 
-<section>
-    <h2 data-key="foreword_title"></h2>
-    <p data-key="foreword_content"></p>
+<section class="foreword-section">
+
+    <div class="container">
+
+        <div class="foreword-header">
+            <h2 data-key="foreword_title"></h2>
+            <div class="underline"></div>
+        </div>
+
+        <div class="foreword-content">
+            <p data-key="foreword_paragraph_1"></p>
+            <p data-key="foreword_paragraph_2"></p>
+            <p data-key="foreword_paragraph_3"></p>
+        </div>
+
+        <div class="board-section">
+            <h3 data-key="board_title"></h3>
+
+            <div class="board-grid">
+                <div class="board-card">
+                    <span data-key="chairperson_role"></span>
+                    <h4 data-key="chairperson_name"></h4>
+                </div>
+
+                <div class="board-card">
+                    <span data-key="secretary_role"></span>
+                    <h4 data-key="secretary_name"></h4>
+                </div>
+
+                <div class="board-card">
+                    <span data-key="treasurer_role"></span>
+                    <h4 data-key="treasurer_name"></h4>
+                </div>
+
+                <div class="board-card">
+                    <span data-key="member_role"></span>
+                    <h4 data-key="member1_name"></h4>
+                </div>
+
+                <div class="board-card">
+                    <span data-key="member_role"></span>
+                    <h4 data-key="member2_name"></h4>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
 </section>
 
 <section>
