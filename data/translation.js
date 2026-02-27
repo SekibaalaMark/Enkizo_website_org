@@ -30,8 +30,26 @@ const translations = {
 
 
 
-        introduction_title: "Introduction",
-        introduction_content: "Our organization was founded to promote social inclusion and financial transparency.",
+
+       introduction_title: "Introduction",
+
+        intro_paragraph_1:
+        "We believe that education and vocational knowledge are the key to a better future, self-sufficiency, and sustainable poverty alleviation for both young people, their families, and the future of the country. In 2017, we visited Uganda for the first time and traveled to the rural Luwero district. There, we met high school students with big dreams and clear ambitions. Although many could complete high school with limited resources, they had no idea how they would ever afford further education.",
+
+        intro_paragraph_2:
+        "Pursuing further education is not a given in Uganda. For many who do not receive opportunities, the future often looks uncertain and limited. This is not only heartbreaking for the young people themselves, but it also leads to their talents being lost.",
+
+        intro_highlight_title: "Why It Matters",
+        intro_highlight_text:
+        "Education is not merely knowledge — it is dignity, independence, and the foundation for sustainable development.",
+
+        partner_title: "Local Partnership and Long-Term Commitment",
+
+        partner_paragraph:
+        "In 2023, we connected with Paul and Damali Zziwa in Uganda. Damali serves as a pastor within the Anglican Church and works as a university lecturer in Ndejje, while Paul is employed at Compassion Uganda. For many years, they have selflessly supported youth in the Luwero district. They provide free guidance, spiritual care, health support, and help create study plans, firmly believing that education unlocks purpose and opportunity. Their support continues beyond the age of eighteen, until each young person becomes self-sufficient.",
+
+
+
 
         mission_title: "Mission, Vision, and Objectives",
         mission_content: "Our mission is to create lasting social impact through strategic partnerships."
@@ -67,9 +85,27 @@ const translations = {
         member2_name: "Claude Ngabo",
 
 
-        
+
+
         introduction_title: "Inleiding",
-        introduction_content: "Onze organisatie is opgericht om sociale inclusie en financiële transparantie te bevorderen.",
+
+        intro_paragraph_1:
+        "Wij geloven dat onderwijs en vakkennis de sleutel zijn tot een betere toekomst, zelfredzaamheid en duurzame armoedebestrijding voor jongeren, hun families en de toekomst van het land. In 2017 bezochten wij voor het eerst Oeganda en reisden wij naar het landelijke district Luwero. Daar ontmoetten wij middelbare scholieren met grote dromen en duidelijke ambities. Hoewel velen met beperkte middelen hun middelbare school konden afronden, wisten zij niet hoe zij vervolgonderwijs ooit zouden kunnen bekostigen.",
+
+        intro_paragraph_2:
+        "Vervolgonderwijs volgen is in Oeganda geen vanzelfsprekendheid. Voor velen die geen kansen krijgen, blijft het toekomstperspectief onzeker en beperkt. Dit is niet alleen hartverscheurend voor de jongeren zelf, maar leidt er ook toe dat talent verloren gaat.",
+
+        intro_highlight_title: "Waarom Dit Belangrijk Is",
+        intro_highlight_text:
+        "Onderwijs is niet alleen kennis — het is waardigheid, onafhankelijkheid en de basis voor duurzame ontwikkeling.",
+
+        partner_title: "Lokale Samenwerking en Langdurige Betrokkenheid",
+
+        partner_paragraph:
+        "In 2023 kwamen wij in contact met Paul en Damali Zziwa in Oeganda. Damali is predikant binnen de Anglicaanse Kerk en werkzaam als universitair docent in Ndejje, terwijl Paul werkzaam is bij Compassion Uganda. Al vele jaren zetten zij zich belangeloos in voor jongeren in het district Luwero. Zij bieden kosteloze begeleiding, geestelijke ondersteuning, zorg voor fysieke gezondheid en helpen bij het opstellen van studieplannen, overtuigd dat onderwijs de sleutel is tot doel en kansen. Hun ondersteuning stopt niet op achttienjarige leeftijd, maar gaat door totdat iedere jongere zelfredzaam is.",
+        
+
+        
 
         mission_title: "Missie, Visie en Doelstellingen",
         mission_content: "Onze missie is het creëren van blijvende sociale impact via strategische samenwerkingen."
