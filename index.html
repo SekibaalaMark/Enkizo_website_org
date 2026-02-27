@@ -2,187 +2,126 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NGO: Netherlands to Uganda</title>
-    <link rel="stylesheet" href="style.css">
+    <title>NGO Strategic Plan</title>
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
-    <nav class="navbar">
-        <div class="logo">NGO Logo</div>
-        <ul class="nav-links">
-            <li><a href="#mission" data-i18n="nav_mission">Mission</a></li>
-            <li><a href="#fundraising" data-i18n="nav_funds">Funds</a></li>
-            <li><a href="#transparency" data-i18n="nav_transparency">Transparency</a></li>
-        </ul>
-        <div class="lang-switcher">
-            <button onclick="changeLanguage('en')">EN</button>
-            <button onclick="changeLanguage('nl')">NL</button>
-        </div>
-    </nav>
+<header>
+    <h1 data-key="site_title"></h1>
 
-    <header class="hero">
-        <h1 data-i18n="hero_title">Supporting Children in Uganda</h1>
-        <p data-i18n="hero_subtitle">Bridging hope from the Netherlands.</p>
-    </header>
+    <div class="language-switch">
+        <button onclick="setLanguage('en')">English</button>
+        <button onclick="setLanguage('nl')">Dutch</button>
+    </div>
+</header>
 
-    <main>
-        <section id="foreword" class="content-section">
-            <div class="container">
-                <h2 data-i18n="foreword_title">Foreword</h2>
-                
-                <div class="text-block">
-                    <p data-i18n="foreword_p1">Before you lies the policy plan of the Enkizo Foundation. 
-                        This foundation is committed to providing young people in Uganda with the opportunity to pursue vocational training.
-                        Enkizo means 'a chosen opportunity' in Luganda.This plan describes the origin of the foundation, the ambitions it has,
-                        the vision and mission, and the associated objectives.The board will present a preliminary annual report, which will 
-                        provide accountability for the initial choices made based on the policy plan.</p>
-                    <!--<p data-i18n="foreword_p2">Enkizo means 'a chosen opportunity' in Luganda...</p>-->
-                </div>
+<main>
 
-                <div class="board-container">
-                    <h3 data-i18n="board_title">The Board</h3>
-                    <div class="board-grid">
-                        <div class="board-member">
-                            <strong data-i18n="role_chair">Chairperson</strong>
-                            <span>Marlies Kolthof</span>
-                        </div>
-                        <div class="board-member">
-                            <strong data-i18n="role_sec">Secretary</strong>
-                            <span>Mayte Garcia Faria Delgado</span>
-                        </div>
-                        <div class="board-member">
-                            <strong data-i18n="role_treasurer">Treasurer</strong>
-                            <span>Tineke van der Veen</span>
-                        </div>
-                        <div class="board-member">
-                            <strong data-i18n="role_member">Board Member</strong>
-                            <span>Richelle Fennema</span>
-                        </div>
-                        <div class="board-member">
-                            <strong data-i18n="role_member">Board Member</strong>
-                            <span>Claude Ngabo</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+<section>
+    <h2 data-key="foreword_title"></h2>
+    <p data-key="foreword_content"></p>
+</section>
 
-        <section id="introduction" class="content-section">
-            <div class="container">
-                <h2 data-i18n="intro_title">Introduction</h2>
-                <div class="text-block">
-                    <p data-i18n="intro_p1">We believe that education and vocational knowledge are the key to 
-                    a better future, self-sufficiency, and sustainable poverty alleviation for both young people,
-                     their families, and the future of the country. In 2017 we were in Uganda for the first time 
-                     and visited the rural Luwero district. There, we came into contact mainly with high school students.
-                      They had a clear vision of what they wanted to become, and their dreams were big. 
-                      Although many of them could complete their high school education with limited resources,
-                       they did not know how they would ever be able to afford further education.
-                        Pursuing further education is not a given in Uganda, and for many who do not receive opportunities,
-                         there often remains a bleak future perspective. This is not only heartbreaking for themselves,
-                         but it also results in their talents being wasted.
-                    </p>
-                    <p data-i18n="intro_p2">
-                        In 2023, we came into contact with a Ugandan couple, Paul and Damali Zziwa. She is a pastor of the 
-                        Anglican church and is currently working as a lecturer at a university in Ndejje. He is employed at 
-                        Compassion in Uganda. This couple has been selflessly committed to the youth in the Luwero district for a 
-                        longer time. They take in the youth who come their way, free of charge, and coach them in finding their 
-                        'purpose in life.' They provide spiritual support to the youth, ensure their physical health, and work 
-                        together with the youth on a study plan, as they are convinced that education is the key to a better future. 
-                        Their support does not stop at the age of eighteen; they continue to support the youth until they are self-sufficient.
+<section>
+    <h2 data-key="introduction_title"></h2>
+    <p data-key="introduction_content"></p>
+</section>
 
-                    </p>
-                </div>
-            </div>
-        </section>
+<section>
+    <h2 data-key="mission_and_vision_title"></h2>
+    <p data-key="mission_content"></p>
+</section>
 
-        <section id="mvo" class="mvo-section">
-            <div class="container mvo-grid">
-                <div class="mvo-card">
-                    <h3 data-i18n="mission_title">Mission</h3>
-                    <p data-i18n="mission_text">
-                        Our mission is to give youth and students in Uganda the opportunity to fully develop themselves by supporting 
-                        them in their studies, health, and future prospects. We do this together with local partners, allowing 
-                        them to make a sustainable and meaningful contribution to their community from their own strength.
-                    </p>
-                </div>
-                <div class="mvo-card">
-                    <h3 data-i18n="vision_title">Vision</h3>
-                    <p data-i18n="vision_text">
-                        We strive for Ugandan students, regardless of background, to have the opportunity to fully develop 
-                        their talents to contribute to a just society. We believe in a generation that, through education 
-                        and support, will develop into self-aware individuals who strengthen their community, break the cycle 
-                        of poverty, and build a sustainable future.
-                    </p>
-                </div>
-                <div class="mvo-card highlight">
-                    <h3 data-i18n="obj_title">Objective</h3>
-                    <p data-i18n="objective_text_1">
-                        •	According to the statutes, the foundation's goal is: By directly collaborating with local organizations 
-                        (Anglican church denomination) and their representatives, namely Paul and Damali ZZiwa, we aim to financially 
-                        and coachingly support young people in Uganda in pursuing the most suitable vocational training. We do not 
-                        discriminate based on background, skin color, religion, or gender
-                    </p>
-                    <p data-i18n="objective_text_2">
-                        •	We aim to provide students in Uganda not only access to quality education but also support in their 
-                        overall development through funding studies, promoting their mental and physical health, and providing 
-                        guidance towards employment, in close collaboration with local partners. With this, we want to contribute 
-                        to a generation that can build a sustainable future with confidence, self-reliance, and well-being. 
-                    </p>
-                    <ul data-i18n="obj_list">
-                        </ul>
-                    <p><em data-i18n="non_profit">The foundation is non-profit.</em></p>
-                </div>
-            </div>
-        </section>
+<!-- Continue same structure for all sections -->
 
-        <section id="strategy" class="content-section">
-            <div class="container">
-                <h2 data-i18n="strat_title">Strategy and Activities</h2>
-                <p class="strat-guideline" data-i18n="strat_guideline">Our strategy is focused on...</p>
-                
-                <div class="pillars-grid">
-                    <div class="pillar">
-                        <span class="number">1</span>
-                        <h4 data-i18n="p1_title">Education & Study Support</h4>
-                        <p data-i18n="p1_text">Providing scholarships...</p>
-                    </div>
-                    <div class="pillar">
-                        <span class="number">2</span>
-                        <h4 data-i18n="p2_title">Health & Well-being</h4>
-                        <p data-i18n="p2_text">Ensuring access to basic healthcare...</p>
-                    </div>
-                    <div class="pillar">
-                        <span class="number">3</span>
-                        <h4 data-i18n="p3_title">Career & Future Perspective</h4>
-                        <p data-i18n="p3_text">Career orientation and skills training...</p>
-                    </div>
-                    <div class="pillar">
-                        <span class="number">4</span>
-                        <h4 data-i18n="p4_title">Collaboration & Sustainability</h4>
-                        <p data-i18n="p4_text">Working with local partners...</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <!-- Above is the Introduction -->
+<!--
+<section>
+    <h2 data-key="vision_title"></h2>
+    <p data-key="vision_content"></p>
+</section>
+ -->
 
 
-        <section id="mission-vision">
-            <h2 data-i18n="sec_mvo_title">Mission, Vision, and Objectives</h2>
-            <div class="mvo-grid">
-                <div data-i18n="mission_box">Mission content...</div>
-                <div data-i18n="vision_box">Vision content...</div>
-            </div>
-        </section>
+<section>
+    <h2 data-key="objectives_title"></h2>
+    <p data-key="objectives_content"></p>
+</section>
 
-        </main>
+<section>
+    <h2 data-key="strategy_and_activities_title"></h2>
+    <p data-key="strategy_and_activities_content"></p>
+</section>
 
-    <footer>
-        <p>&copy; 2026 NGO Name. <span data-i18n="footer_text">Dedicated to Ugandan children.</span></p>
-    </footer>
+<section>
+    <h2 data-key="approach_title"></h2>
+    <p data-key="approach_content"></p>
+</section>
 
-    <script src="script.js"></script>
+
+<section>
+    <h2 data-key="evaluation_title"></h2>
+    <p data-key="evaluation_content"></p>
+</section>
+
+<section>
+    <h2 data-key="fundraising_assetManagement_spending_resources_title"></h2>
+    <p data-key="fundraising_assetManagement_spending_resources_content"></p>
+</section>
+
+<section>
+    <h2 data-key="organization_management_title"></h2>
+    <p data-key="organization_management_content"></p>
+</section>
+
+<section>
+    <h2 data-key="transparency_and_publication_obligation_title"></h2>
+    <p data-key="transparency_and_publication_obligation_content"></p>
+</section>
+
+<section>
+    <h2 data-key="budget_as_start_title"></h2>
+    <p data-key="budget_as_start_content"></p>
+</section>
+
+
+<section>
+    <h2 data-key="what_has_been_done_so_far_title"></h2>
+    <p data-key="what_has_been_done_so_far_content"></p>
+</section>
+
+
+<section>
+    <h2 data-key="policy_intentions_risk_analysis_title"></h2>
+    <p data-key="policy_intentions_risk_analysis_content"></p>
+</section>
+
+
+
+<section>
+    <h2 data-key="afterword_title"></h2>
+    <p data-key="afterword_content"></p>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</main>
+
+<script src="data/translations.js"></script>
+<script src="js/main.js"></script>
+
 </body>
 </html>
